@@ -67,7 +67,7 @@
 <!-- REPOS:START -->
 | Repositorio | Descripción | Lenguaje | ⭐ | Última actividad |
 |---|---|---|---|---|
-| [nexus-demo](https://github.com/guillermocely/nexus-demo) | practica | - | 0 | 2026-11-28 |
+| [nexus-pruebas](https://github.com/guillermocely/nexus-pruebas) | practica | - | 0 | 2026-11-28 |
 | [proyectoM1_GuillermoCely](https://github.com/guillermocely/proyectoM1_GuillermoCely) | paleta de colores  | JavaScript | 0 | 2026-11-22 |
 | [proyectoM4_GuillermoCely](https://github.com/guillermocely/proyectoM4_GuillermoCely) | Gestor de tareas con login, prioridades, fechas y sincronización en tiempo real. | TypeScript | 0 | 2026-11-09 |
 | [proyectoM3_GuillermoCely](https://github.com/guillermocely/proyectoM3_GuillermoCely) | chatbox | JavaScript | 0 | 2026-09-22 |
